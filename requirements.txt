@@ -1,0 +1,18 @@
+# Dépendances principales
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# API et MLOps
+fastapi
+uvicorn[standard]
+mlflow
+
+# Jupyter notebook (pour l'exploration)
+jupyter
+
+# Tests et qualité de code
+pytest
+joblib
